@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_etag",
+  "package": "fastapi-etag",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_etag — مكتبة fastapi_etag للغة APL للغة APL",
+  "description": "مكتبة fastapi_etag للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_etag.",
+  "entry": "fastapi_etag_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-etag"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_etag"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_etag"
+}
